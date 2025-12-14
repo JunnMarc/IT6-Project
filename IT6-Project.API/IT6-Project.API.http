@@ -1,0 +1,6 @@
+@IT6_Project.API_HostAddress = http://localhost:5074
+
+GET {{IT6_Project.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
